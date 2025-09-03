@@ -1,0 +1,11 @@
+;match;category;base_m
+0;('Alaves', 'Betis');('B', 'B');0.9
+1;('Barcelona', 'Atletico');('A', 'A');2.0
+2;('Levante', 'Valladolid');('B', 'C');0.75
+3;('Español', 'Real Madrid');('B', 'A');1.3
+4;('Osasuna', 'Eibar');('C', 'C');0.47
+5;('Mallorca', 'Celta');('C', 'B');0.75
+6;('R. Sociedad', 'Athletic');('B', 'B');0.9
+7;('Granada', 'Valencia');('C', 'B');0.75
+8;('Leganes', 'Villareal');('C', 'B');0.75
+9;('Sevilla', 'Getafe');('B', 'B');0.9
